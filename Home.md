@@ -1,0 +1,3 @@
+Welcome to the SampleCrunch wiki!
+
+Sample Crunch is a free and open log reader and analyzer. It is a base onto which build extentions for custom formats and visualization. Out of the box only parsing of simple comma separated files and limited plotting are supported. The license allows for properitary format parsers to be implemented and that has been done numerous times. See the [[Custom parser guide | parser-guide]] on how to implement a such. 
